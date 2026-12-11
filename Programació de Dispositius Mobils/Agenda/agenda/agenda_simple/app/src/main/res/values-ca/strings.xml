@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Agenda</string>
+    <string name="title_contacts">Contactes</string>
+    <string name="title_new">Nou contacte</string>
+    <string name="title_view">Detall del contacte</string>
+    <string name="title_edit">Modificar contacte</string>
+    <string name="add_contact">Afegir contacte</string>
+    <string name="empty_list">Encara no hi ha contactes</string>
+    <string name="name">Nom</string>
+    <string name="surname">Cognoms</string>
+    <string name="address">Adreça</string>
+    <string name="phone">Telèfon</string>
+    <string name="email">Correu electrònic</string>
+    <string name="birth_date">Data de naixement (dd/mm/aaaa)</string>
+    <string name="edit">Modificar</string>
+    <string name="delete">Esborrar</string>
+    <string name="accept">Accepta</string>
+    <string name="cancel">Cancel·la</string>
+    <string name="error_name_required">El nom és obligatori</string>
+    <string name="call">Trucar</string>
+    <string name="send_mail">Enviar correu</string>
+</resources>

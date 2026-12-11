@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Agenda</string>
+    <string name="title_contacts">Contacts</string>
+    <string name="title_new">New contact</string>
+    <string name="title_view">Contact details</string>
+    <string name="title_edit">Edit contact</string>
+    <string name="add_contact">Add contact</string>
+    <string name="empty_list">No contacts yet</string>
+    <string name="name">First name</string>
+    <string name="surname">Last name</string>
+    <string name="address">Address</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="birth_date">Date of birth (dd/mm/yyyy)</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="accept">Accept</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_name_required">First name is required</string>
+    <string name="call">Call</string>
+    <string name="send_mail">Send email</string>
+</resources>
