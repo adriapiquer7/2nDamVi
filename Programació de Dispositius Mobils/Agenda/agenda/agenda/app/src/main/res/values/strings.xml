@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Agenda</string>
+    <string name="title_contacts">Contactos</string>
+    <string name="title_new">Nuevo contacto</string>
+    <string name="title_view">Detalle del contacto</string>
+    <string name="title_edit">Modificar contacto</string>
+    <string name="add_contact">Añadir contacto</string>
+    <string name="empty_list">Todavía no hay contactos</string>
+
+    <string name="name">Nombre</string>
+    <string name="surname">Apellidos</string>
+    <string name="address">Dirección</string>
+    <string name="phone">Teléfono</string>
+    <string name="email">Correo electrónico</string>
+    <string name="birth_date">Fecha de nacimiento</string>
+
+    <string name="view">Ver</string>
+    <string name="edit">Modificar</string>
+    <string name="delete">Borrar</string>
+    <string name="accept">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <string name="confirm_delete_msg">¿Borrar a %1$s?</string>
+    <string name="error_name_required">El nombre es obligatorio</string>
+    <string name="call">Llamar</string>
+    <string name="send_mail">Enviar correo</string>
+    <string name="no_app">No hay ninguna aplicación disponible para esta acción</string>
+</resources>
